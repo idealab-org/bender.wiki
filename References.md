@@ -1,6 +1,8 @@
 1. Stroop Effect
 
    a. Papers citing the Stroop effect - https://scholar.google.com/scholar?start=10&q=stroop+effect&hl=en&as_sdt=0,14
+  
+   b. https://rstudio-pubs-static.s3.amazonaws.com/118060_fcdc77aa7ffb452bb4cc8b67021d973a.html
 
 2. ELIZA - MIT - https://dl.acm.org/citation.cfm?id=365168
 
